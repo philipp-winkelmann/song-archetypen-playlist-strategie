@@ -400,7 +400,7 @@ ggplot(df_audio_long, aes(y = wert)) +
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-13-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/boxplots_audio_merkmale.png)<!-- -->
 
 ``` r
 # IQR-Methode zur Identifikation potenzieller Ausreißer
@@ -451,7 +451,7 @@ ggplot(df_audio_long, aes(x = wert)) +
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-15-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/verteilungen_audio_merkmale.png)<!-- -->
 
 ``` r
 # 6) Korrelationen
@@ -493,7 +493,7 @@ ggplot(cor_df, aes(x = Var1, y = Var2, fill = Freq)) +
   theme(axis.text.x = element_text(angle = 45, hjust = 1))
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-17-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/korrelationsmatrix.png)<!-- -->
 
 ``` r
 # 7) Erste Visualisierung zweier Merkmale
@@ -514,7 +514,7 @@ ggplot(df_songs_eindeutig, aes(x = energy, y = loudness)) +
 
     ## `geom_smooth()` using formula = 'y ~ x'
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-19-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/energy_vs_loudness.png)<!-- -->
 
 ``` r
 # ============================================================================
@@ -707,7 +707,7 @@ ggplot(pca_varianz, aes(x = Nummer)) +
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-23-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/screeplot.png)<!-- -->
 
 ``` r
 # PCA-Scores speichern
@@ -820,7 +820,7 @@ ggplot(starke_ladungen, aes(x = reorder(Variable, abs_ladung), y = Ladung, fill 
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-27-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/pca_ladungen.png)<!-- -->
 
 ``` r
 # Songs mit hohen und niedrigen Scores je Hauptkomponente
@@ -1012,7 +1012,7 @@ for (pc in paste0("PC", 1:anzahl_komponenten)) {
 }
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-29-1.png)<!-- -->![](song_clustering_files/figure-gfm/unnamed-chunk-29-2.png)<!-- -->![](song_clustering_files/figure-gfm/unnamed-chunk-29-3.png)<!-- -->![](song_clustering_files/figure-gfm/unnamed-chunk-29-4.png)<!-- -->![](song_clustering_files/figure-gfm/unnamed-chunk-29-5.png)<!-- -->![](song_clustering_files/figure-gfm/unnamed-chunk-29-6.png)<!-- -->
+![](song_clustering_files/figure-gfm/pc1_extremsongs.png)<!-- -->![](song_clustering_files/figure-gfm/pc2_extremsongs.png)<!-- -->![](song_clustering_files/figure-gfm/pc3_extremsongs.png)<!-- -->![](song_clustering_files/figure-gfm/pc4_extremsongs.png)<!-- -->![](song_clustering_files/figure-gfm/pc5_extremsongs.png)<!-- -->![](song_clustering_files/figure-gfm/pc6_extremsongs.png)<!-- -->
 
 ``` r
 # ============================================================================
@@ -1089,7 +1089,7 @@ ggplot(elbow_tabelle, aes(x = Clusteranzahl, y = WSS)) +
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-31-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/elbow_methode.png)<!-- -->
 
 ``` r
 # Silhouette-Kriterium für k = 2 bis 10
@@ -1141,7 +1141,7 @@ ggplot(silhouette_df, aes(x = k, y = silhouette)) +
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-33-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/silhouette_kriterium.png)<!-- -->
 
 ``` r
 # Die Silhouette-Werte liegen insgesamt auf einem moderaten Niveau.
@@ -1211,7 +1211,7 @@ ggplot(gap_df, aes(x = k, y = gap)) +
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-35-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/gap_statistik.png)<!-- -->
 
 ``` r
 # Finale Clusterlösung mit k = 6
@@ -1295,7 +1295,7 @@ plot(sil_final, col = 1:anzahl_cluster, border = NA,
      main = "Silhouette-Plot der finalen Clusterlösung (k = 6)")
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-39-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/silhouette_plot_k6.png)<!-- -->
 
 ``` r
 # Durchschnittliche PCA-Scores je Cluster
@@ -1334,7 +1334,7 @@ ggplot(df_cluster_final, aes(x = PC1, y = PC2, color = cluster)) +
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-43-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/cluster_pc1_pc2.png)<!-- -->
 
 ``` r
 # PC1 vs. PC3
@@ -1344,7 +1344,7 @@ ggplot(df_cluster_final, aes(x = PC1, y = PC3, color = cluster)) +
   labs(title = "Clusterlösung: PC1 vs. PC3", x = "PC1", y = "PC3", color = "Cluster")
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-43-2.png)<!-- -->
+![](song_clustering_files/figure-gfm/cluster_pc1_pc3.png)<!-- -->
 
 ``` r
 # PC4 vs. PC5
@@ -1354,7 +1354,7 @@ ggplot(df_cluster_final, aes(x = PC4, y = PC5, color = cluster)) +
   labs(title = "Clusterlösung: PC4 vs. PC5", x = "PC4", y = "PC5", color = "Cluster")
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-43-3.png)<!-- -->
+![](song_clustering_files/figure-gfm/cluster_pc4_pc5.png)<!-- -->
 
 ``` r
 # 3D-Visualisierung (interaktiv, nur in RStudio)
@@ -1456,7 +1456,7 @@ ggplot(cluster_profile_long, aes(x = merkmal, y = cluster, fill = z_mittelwert))
   theme(axis.text.x = element_text(angle = 45, hjust = 1))
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-47-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/heatmap_cluster_profile.png)<!-- -->
 
 ``` r
 # Profilierung über Kontextvariablen
@@ -1511,7 +1511,7 @@ ggplot(genre_verteilung, aes(x = playlist_genre, y = anteil, fill = cluster)) +
   theme(axis.text.x = element_text(angle = 45, hjust = 1))
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-49-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/genres_je_cluster.png)<!-- -->
 
 ``` r
 # Verteilung der Playlist-Subgenres je Cluster
@@ -1560,7 +1560,7 @@ ggplot(top_subgenres, aes(x = reorder(playlist_subgenre, anteil), y = anteil, fi
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-49-2.png)<!-- -->
+![](song_clustering_files/figure-gfm/subgenres_je_cluster.png)<!-- -->
 
 ``` r
 # Durchschnittliche Track-Popularity je Cluster
@@ -1605,7 +1605,7 @@ ggplot(popularitaet_cluster, aes(x = cluster, y = track_popularity, fill = clust
   )
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-49-3.png)<!-- -->
+![](song_clustering_files/figure-gfm/popularitaet_je_cluster.png)<!-- -->
 
 ``` r
 # Repräsentative Songs je Cluster
@@ -1779,7 +1779,7 @@ ggplot(df_cluster_final, aes(x = PC1, y = PC2, color = archetyp)) +
   guides(color = guide_legend(nrow = 3))
 ```
 
-![](song_clustering_files/figure-gfm/unnamed-chunk-53-1.png)<!-- -->
+![](song_clustering_files/figure-gfm/archetypen.png)<!-- -->
 
 ``` r
 cat("\n=== Analyse abgeschlossen ===\n")
