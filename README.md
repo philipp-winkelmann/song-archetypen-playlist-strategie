@@ -31,28 +31,4 @@ Welche typischen „Klangprofile“ gibt es im Songkatalog, und wie lassen sie s
 | 1 | Energetic Mixed Genre & Live-Feeling | 2.197 | 35,0 | Hohe Energy, höchste Liveness, gemischte Genres | Hype-, Festival- und Workout-Playlists |
 | 2 | High-Energy Rock/EDM Crossover | 7.109 | 39,0 | Höchste Energy und Loudness | Training-, Motivations- und Party-Playlists |
 | 3 | Instrumental EDM & Club Sounds | 2.268 | 29,2 | Sehr hohe Instrumentalness | Club-, Fokus- und Discovery-Playlists |
-| 4 | Ruhige Soul-, R&B- und Alternative-Sounds | 4.259 | 41,4 | Niedrigste Energy, höchste Acousticness | Chill-, Late-Night- und Acoustic-Playlists |
-| 5 | Urban Rap & Hip-Hop | 3.250 | 42,6 | Höchste Speechiness | Rap- und Urban-Playlists, Mainstream-Einstieg |
-| 6 | Feel-Good Latin, Pop & R&B | 9.273 | 41,0 | Höchste Danceability und Valence | Sommer-, Gute-Laune- und Pre-Party-Playlists |
-
-![Clusterlösung mit Archetypen](song_clustering_files/figure-gfm/unnamed-chunk-53-1.png)
-
-### Cluster-Profile
-
-Die Heatmap zeigt für jedes Cluster, welche Audio-Merkmale über- (rot) oder unterdurchschnittlich (blau) ausgeprägt sind.
-
-![Heatmap der Cluster-Profile](song_clustering_files/figure-gfm/unnamed-chunk-47-1.png)
-
-### Popularität je Cluster
-
-Rap/Hip-Hop und ruhige Soul-Sounds sind im Schnitt am populärsten. Instrumentale Club-Tracks liegen deutlich darunter und eignen sich daher eher für Nischen- und Discovery-Playlists als für Reichweite.
-
-![Popularität je Cluster](song_clustering_files/figure-gfm/unnamed-chunk-49-3.png)
-
-### Wahl der Komponenten und der Clusteranzahl
-
-| Screeplot (PCA) | Silhouette-Kriterium |
-|---|---|
-| ![Screeplot](song_clustering_files/figure-gfm/unnamed-chunk-23-1.png) | ![Silhouette](song_clustering_files/figure-gfm/unnamed-chunk-33-1.png) |
-
-Die höchste Silhouette liegt bei k = 2 (0,21). Diese Lösung ist für
+| 4 | Ruhige Soul-, R&B- und Alternative-Sounds | 4.259 | 41,4 | Niedrigste Energy,
