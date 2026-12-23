@@ -71,8 +71,9 @@ Die höchste Silhouette liegt bei k = 2 (0,21). Diese Lösung ist für Playlist-
 |---|---|
 | `song_clustering.R` | Vollständiges Analyse-Skript |
 | `song_clustering.md` | Gerenderte Auswertung mit Code, Ausgaben und allen Grafiken |
+| `soundfhlow_songs.csv` | Datensatz (32.833 Playlist-Einträge, 23 Variablen) |
 
-Die Songdaten stammen aus dem Kursmaterial und sind nicht im Repository enthalten.
+Das Skript liest den Datensatz direkt aus dem Projektordner ein und kann ohne Anpassungen ausgeführt werden.
 
 ## Technologien
 
